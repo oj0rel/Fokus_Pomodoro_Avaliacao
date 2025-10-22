@@ -52,5 +52,5 @@ O projeto foi criado como uma aplicação mobile focada em produtividade, permit
 ## 👨‍💻 Autor
 
 **Gabriel Santos Gonçalves da Silva**
-Estudante de Análise e Desenvolvimento de Sistemas
+- Estudante de Análise e Desenvolvimento de Sistemas -
 [LinkedIn](https://www.linkedin.com/in/ogabrieusiuva)
